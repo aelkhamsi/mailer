@@ -11,7 +11,7 @@ const sendEmail = (req, res) => {
   const subject = getMailSubject(templateName)
   
   const mailOptions = {
-    from: "MTYM <mtym@noreply.com>",
+    from: "MDM <mdm@noreply.com>",
     to: recipient,
     subject,
     html: template,
